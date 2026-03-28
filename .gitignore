@@ -1,0 +1,21 @@
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Dependencias
+node_modules/
+
+# Datos de autenticación de WhatsApp
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Data de usuarios
+cumples.json
+
+# Imagenes
+imagenes/
